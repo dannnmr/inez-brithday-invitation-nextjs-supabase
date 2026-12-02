@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { FloatingDecoration } from "./ui/FloatingDecoration";
 import { siteConfig } from "../config/invitation";
 
+import { DannysCard } from "@/components/DannysCard";
 export function Footer() {
   return (
     <footer className="relative py-6 md:py-8 bg-[#fbeede] flex flex-col items-center justify-center overflow-hidden border-t border-[#fbeede]/20 w-full">
@@ -51,33 +52,7 @@ export function Footer() {
         </div>
 
         {/* Right: Contact Designer minimal glass card */}
-        <a
-          href="https://wa.me/59168183484?text=Hola%20Daniela!%20Me%20gustaría%20saber%20más%20sobre%20tus%20diseños%20de%20invitaciones%20digitales."
-          target="_blank"
-          rel="noopener noreferrer"
-          className="relative flex items-center justify-between gap-5 py-3 px-5 bg-[#380104]/85 backdrop-blur-md border border-[#fbeede]/25 hover:border-[#fbeede]/50 rounded-2xl transition-all duration-300 group shadow-md hover:shadow-lg hover:scale-[1.02] cursor-pointer max-w-sm w-full md:w-auto shrink-0 select-none overflow-hidden"
-        >
-          {/* Ticket Info */}
-          <div className="flex flex-col text-left pl-1">
-            <span className="text-[7.5px] uppercase tracking-[0.25em] text-[#fbeede] font-extrabold">Digital Invitation Design</span>
-            <span className="text-xs md:text-sm font-sans text-[#FAF4EA] font-black uppercase mt-0.5 tracking-widest block">Daniela Miranda</span>
-            <span className="text-[8px] md:text-[9px] font-sans text-[#FAF4EA]/50 font-medium tracking-normal mt-0.5">¿Quieres una invitación como esta?</span>
-          </div>
-
-          {/* Action Button */}
-          <div className="bg-[#FAF4EA] text-[#380104] px-4 py-2 rounded-xl text-[9.5px] uppercase tracking-wider font-extrabold shadow-xs group-hover:bg-[#fbeede] group-hover:text-[#380104] transition-all shrink-0 flex items-center gap-1.5 border border-white/5">
-            <span>Contacto</span>
-            <svg
-              className="w-2.5 h-2.5 transform group-hover:translate-x-0.5 transition-transform"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              viewBox="0 0 24 24"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-            </svg>
-          </div>
-        </a>
+        <DannysCard contactHref="https://wa.me/59168183484?text=Hola%20Daniela!%20Me%20gustaría%20saber%20más%20sobre%20tus%20diseños%20de%20invitaciones%20digitales." ink="#FAF4EA" label="#fbeede" surface="rgba(56,1,4,0.85)" border="rgba(251,238,222,0.25)" button="#FAF4EA" buttonText="#380104" glass />
 
       </div>
     </footer>
